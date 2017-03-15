@@ -32,7 +32,7 @@ Example :
 |:--------------:|:--------------------:|:----------------:|:-----------------:|----------------------:|
 |req num         |0                     |number of human   |NONE               |response hello         |
 |req num         |1                     |number of human   |NONE               |Disconnection          |
-|req num         |2                     |number of keystate|[keystate (2 uint16/player)]|send keystate to server |
+|req num         |2                     |number of keystate|[keystate Uint16]  |send keystate to server |
 
 **Object send by server**
 
