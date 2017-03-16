@@ -38,32 +38,32 @@ Example :
 
 command to draw screen
 
-|Type  |data |data  |data  | DESCRIPTION           |
-|:----:|:---:|:----:|:----:|----------------------:|
-|1     |1    |      |      |Draw player type screen|
-|1     |2    |      |      |Draw sprite screen     |
-|1     |3    |      |      |Draw game option screen|
-|1     |4    |      |      |Draw Level selec screen|
-|1     |5    |      |      |Draw Game              |
+|OjbType|data |data  |data  | DESCRIPTION           |
+|:-----:|:---:|:----:|:----:|----------------------:|
+|1      |1    |      |      |Draw player type screen|
+|1      |2    |      |      |Draw sprite screen     |
+|1      |3    |      |      |Draw game option screen|
+|1      |4    |      |      |Draw Level selec screen|
+|1      |5    |      |      |Draw Game              |
 
 command to draw game config screen
 
-|Type  |data |data  |data  | DESCRIPTION           |
-|:----:|:---:|:----:|:----:|----------------------:|
-|2     |1    |[16 (2uint16)]|      |player type|
-|2     |2    |[16 (2uint16)]|      |sprite type|
-|2     |3    |[14 (2uint16)]|      |game option|
-|2     |4    |[19 (2uint16)]|      |level info|
+| OjbType|data |data  |data  | DESCRIPTION           |
+|:------:|:---:|:----:|:----:|----------------------:|
+|2       |1    |[16 (2uint16)]|      |player type|
+|2       |2    |[16 (2uint16)]|      |sprite type|
+|2       |3    |[14 (2uint16)]|      |game option|
+|2       |4    |[19 (2uint16)]|      |level info|
 
 Game draw commande
 
-|Type  |data |data  |data  | DESCRIPTION           |
-|:----:|:---:|:----:|:----:|----------------------:|
-|3     |[75 uc]|    |      |grid tab|
-|4     |[75 uc]|    |      |bonus tab|
-|5     |[16*2 UInt32]|    |      |player position|
-|6     |[16 char|||player state|
-|7     |game state|time remaining||game state 0 pause 1 game 2 end|
+| OjbType|data |data  |data  | DESCRIPTION           |
+|:------:|:---:|:----:|:----:|----------------------:|
+|3       |[75 uc]|    |      |grid tab|
+|4       |[75 uc]|    |      |bonus tab|
+|5       |[16*2 UInt32]|    |      |player position|
+|6       |[16 char|||player state|
+|7       |game state|time remaining||game state 0 pause 1 game 2 end|
 
 
 
