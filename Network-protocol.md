@@ -52,8 +52,8 @@ command to draw game config screen
 |:------:|:---:|:----:|:----:|----------------------:|
 |2       |1    |[16 char]|      |player type|
 |2       |2    |[16 char]|      |sprite type|
-|2       |3    |[14 char]|      |game option|
-|2       |4    |[19 char]|      |level info|
+|2       |3    |[4 char] |      |game option|
+|2       |4    |[20 char]|      |level info|
 
 Game draw commande
 
