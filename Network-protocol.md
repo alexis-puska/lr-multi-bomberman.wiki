@@ -50,10 +50,10 @@ command to draw game config screen
 
 | OjbType|data |data  |data  | DESCRIPTION           |
 |:------:|:---:|:----:|:----:|----------------------:|
-|2       |1    |[16 (2uint16)]|      |player type|
-|2       |2    |[16 (2uint16)]|      |sprite type|
-|2       |3    |[14 (2uint16)]|      |game option|
-|2       |4    |[19 (2uint16)]|      |level info|
+|2       |1    |[16 char]|      |player type|
+|2       |2    |[16 char]|      |sprite type|
+|2       |3    |[14 char]|      |game option|
+|2       |4    |[19 char]|      |level info|
 
 Game draw commande
 
