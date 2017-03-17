@@ -44,7 +44,8 @@ command to draw screen
 |1      |2    |      |      |Draw sprite screen     |
 |1      |3    |      |      |Draw game option screen|
 |1      |4    |      |      |Draw Level selec screen|
-|1      |5    |      |      |Draw Game              |
+|1      |5    |      |      |Draw Wait Player       |
+|1      |6    |      |      |Draw Game              |
 
 command to draw game config screen
 
@@ -54,6 +55,7 @@ command to draw game config screen
 |2       |2    |[16 char]|      |sprite type|
 |2       |3    |[4 char] |      |game option|
 |2       |4    |[20 char]|      |level info|
+|2       |5    |[2 char] |      |NbConnected|
 
 Game draw commande
 
@@ -64,7 +66,6 @@ Game draw commande
 |5       |[16*2 UInt32]|    |      |player position|
 |6       |[16 char|||player state|
 |7       |game state|time remaining||game state 0 pause 1 game 2 end|
-
 
 
 
