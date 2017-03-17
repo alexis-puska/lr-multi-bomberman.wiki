@@ -40,22 +40,23 @@ command to draw screen
 
 |OjbType|data |data  |data  | DESCRIPTION           |
 |:-----:|:---:|:----:|:----:|----------------------:|
-|1      |1    |      |      |Draw player type screen|
-|1      |2    |      |      |Draw sprite screen     |
-|1      |3    |      |      |Draw game option screen|
-|1      |4    |      |      |Draw Level selec screen|
-|1      |5    |      |      |Draw Wait Player       |
+|1      |1    |      |      |Draw Wait Player       |
+|1      |2    |      |      |Draw player type screen|
+|1      |3    |      |      |Draw sprite screen     |
+|1      |4    |      |      |Draw game option screen|
+|1      |5    |      |      |Draw Level selec screen|
 |1      |6    |      |      |Draw Game              |
 
 command to draw game config screen
 
 | OjbType|data |data  |data  | DESCRIPTION           |
 |:------:|:---:|:----:|:----:|----------------------:|
-|2       |1    |[16 char]|      |player type|
-|2       |2    |[16 char]|      |sprite type|
-|2       |3    |[4 char] |      |game option|
-|2       |4    |[20 char]|      |level info|
-|2       |5    |[2 char] |      |NbConnected|
+|2       |1    |[2 char] |      |NbConnected|
+|2       |2    |[16 char]|      |player type|
+|2       |3    |[16 char]|      |sprite type|
+|2       |4    |[4 char] |      |game option|
+|2       |5    |[20 char]|      |level info|
+
 
 Game draw commande
 
@@ -66,6 +67,5 @@ Game draw commande
 |5       |[16*2 UInt32]|    |      |player position|
 |6       |[16 char|||player state|
 |7       |game state|time remaining||game state 0 pause 1 game 2 end|
-
 
 
