@@ -65,7 +65,7 @@ Game draw commande
 |3       |             | | | |time / new cycle / gameState (pause / in game / end)| X |
 |4       |[735 char]   |    |      | |grid tab| 736 |
 |5       |[735 char]   |    |      | |bonus tab| 736 |
-|6       |[16*2 UInt16]|   |      | |player how draw it| X |
+|6       |UInt16 sprite|louis sprite u char|      | |player how draw it| X |
 |7       |[16 char]    | | | |player state| 17 |
 |8       |index Uint16 | | | |new empty element| 3 |
 |9       |index Uint16 | sprite char| | |rail | 4 |
