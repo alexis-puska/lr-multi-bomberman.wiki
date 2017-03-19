@@ -62,7 +62,7 @@ Game draw commande
 
 | OjbType|data         |data  |data  |data  | DESCRIPTION           | length |
 |:------:|:-----------:|:----:|:----:|:----:|----------------------:|:-:|
-|3       |             | | | |time/new cycle/gameState(pause/in game/end)| X |
+|3       |             | | | |time / new cycle / gameState (pause / in game / end)| X |
 |4       |[735 char]   |    |      | |grid tab| 736 |
 |5       |[735 char]   |    |      | |bonus tab| 736 |
 |6       |[16*2 UInt32]|   |      | |player how draw it| X |
