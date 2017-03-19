@@ -60,24 +60,24 @@ command to draw game config screen
 
 Game draw commande
 
-| OjbType|data |data  |data  | DESCRIPTION           | length |
-|:------:|:---:|:----:|:----:|----------------------:|:-:|
-|3| | | |time/new cycle/gameState(pause/in game/end)| X |
-|4       |[735 char]|    |      |grid tab| 736 |
-|5       |[735 char]|    |      |bonus tab| 736 |
-|6       |[16*2 UInt32]|   |      |player how draw it| X |
-|7       |[16 char]| | |player state| 17 |
-|8| index : Uint16 | | |new empty element| 3 |
-|9| index : Uint16| sprite : char| |rail | 4 |
-|10| posX : Uint32(float)| posY : Uint32(float)| sprite : char| trolley| 10 |
-|11| index : Uint16| sprite : char| sprite : char| button | 4 |
-|12| posX : Uint32(float)| posY : Uint32(float)| sprite : char| burnlouis | 10 |
-|13| | | | burnous (index : Uint16, sprite : char)| X |
-|14| | | | burnwall (index : Uint16, sprite : char)| X |
-|15| | | | explosion (index : Uint16, type : char, sprite : char)| X |
-|16| | | | popbonus (inde : Uint16x, sprite : char)| X |
-|17| | | | suddentdeath (posX, posY, sprite : char)| X |
-|18| | | | bombe (posX : Uint32(float), posY : Uint32(float), type : char, sprite : char)| X |
+| OjbType|data |data  |data  |data  | DESCRIPTION           | length |
+|:------:|:---:|:----:|:----:|:----:|----------------------:|:-:|
+|3| | | | |time/new cycle/gameState(pause/in game/end)| X |
+|4       |[735 char]|    |      | |grid tab| 736 |
+|5       |[735 char]|    |      | |bonus tab| 736 |
+|6       |[16*2 UInt32]|   |      | |player how draw it| X |
+|7       |[16 char]| | | |player state| 17 |
+|8| index : Uint16 | | | |new empty element| 3 |
+|9| index : Uint16| sprite : char| |rail | | 4 |
+|10| posX : Uint32(float)| posY : Uint32(float)| sprite : char| | trolley| 10 |
+|11| index : Uint16| sprite : char| sprite : char| button | | 4 |
+|12| posX : Uint32(float)| posY : Uint32(float)| sprite : char| | burnlouis | 10 |
+|13| index : Uint16| sprite : char| | burnous| | 4 |
+|14| index : Uint16| sprite : char| | burnwall| | 4 |
+|15| index : Uint16| type : char| sprite : char| | explosion| 5 |
+|16| index : Uint16| sprite : char| | popbonus| | 4 |
+|17|  Uint32(float)| posY : Uint32(float)| sprite : char | | suddentdeath | 10 |
+|18| posX : Uint32(float)|posY : Uint32(float) |type : char |sprite : char| bombe | 11 |
 |19| | | |hole (index : Uint16, sprite : char)| X |
 |20| | | |mine (index : Uint16, sprite : char)| X |
 |21| | | |teleporter (index : Uint16, sprite : char)|3|
