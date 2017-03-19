@@ -71,8 +71,8 @@ Game draw commande
 |9       |index Uint16 | sprite char| | |rail | 4 |
 |10      |posX Uint32(float)| posY Uint32(float)| sprite char| | trolley| 10 |
 |11      |index Uint16 | sprite char| sprite char| | button | 4 |
-|12      |posX Uint32(float)| posY Uint32(float)| | sprite char| burnlouis | 10 |
-|13      |index Uint16 | sprite char| | | burnous| 4 |
+|12      |posX Uint32(float)| posY Uint32(float)| sprite char| | burnlouis | 10 |
+|13      |index Uint16 | sprite char| | | burnbonus| 4 |
 |14      |index Uint16 | sprite char| | | burnwall| 4 |
 |15      |index Uint16 | type char| sprite : char| | explosion| 5 |
 |16      |index Uint16 | sprite char| | | popbonus| 4 |
