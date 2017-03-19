@@ -62,10 +62,31 @@ Game draw commande
 
 | OjbType|data |data  |data  | DESCRIPTION           |
 |:------:|:---:|:----:|:----:|----------------------:|
-|3       |[75 uc]|    |      |grid tab|
-|4       |[75 uc]|    |      |bonus tab|
-|5       |[16*2 UInt32]|    |      |player position|
+|3       |[735 char]|    |      |grid tab|
+|4       |[735 char]|    |      |bonus tab|
+|5       |[16*2 UInt32]|   |      |player|
 |6       |[16 char|||player state|
 |7       |game state|time remaining||game state 0 pause 1 game 2 end|
+||||||
+||||||
+||||||
+||||||||||||
 
+//time/new cycle/playerState/gameState(pause/in game/end)
+//player position
 
+//new empty element
+
+//rail
+//trolley
+//button
+//burnlouis
+//burnbonus
+//burnwall
+//exposion
+//popbonus
+//suddentdeath
+//bombe
+//hole
+//mine
+//teleporter
