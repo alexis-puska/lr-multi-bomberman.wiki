@@ -66,7 +66,7 @@ Game draw commande
 |4       |[735 char]|    |      |grid tab|
 |5       |[735 char]|    |      |bonus tab|
 |6       |[16*2 UInt32]|   |      |player how draw it|
-|7       |[16 char|||player state|
+|7       |[16 char]|||player state|
 |8||||game state time remaining game state 0 pause 1 game 2 end|
 |9||||new empty element|
 |10||||rail|
