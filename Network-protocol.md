@@ -68,16 +68,16 @@ Game draw commande
 |6       |[16*2 UInt32]|   |      | |player how draw it| X |
 |7       |[16 char]    | | | |player state| 17 |
 |8       |index Uint16 | | | |new empty element| 3 |
-|9       |index Uint16 | sprite char| |rail | | 4 |
+|9       |index Uint16 | sprite char| | |rail | 4 |
 |10      |posX Uint32(float)| posY Uint32(float)| sprite char| | trolley| 10 |
 |11      |index Uint16 | sprite char| sprite char| | button | 4 |
-|12      |posX Uint32(float)| posY Uint32(float)| | sprite char| | burnlouis | 10 |
+|12      |posX Uint32(float)| posY Uint32(float)| | sprite char| burnlouis | 10 |
 |13      |index Uint16 | sprite char| | | burnous| 4 |
 |14      |index Uint16 | sprite char| | | burnwall| 4 |
 |15      |index Uint16 | type char| sprite : char| | explosion| 5 |
 |16      |index Uint16 | sprite char| | popbonus| | 4 |
 |17      |Uint32 float | posY Uint32(float)| sprite : char | | suddentdeath | 10 |
 |18      |posX Uint32(float)|posY Uint32(float) |type : char |sprite : char| bombe | 11 |
-|19      |index Uint16 | sprite char| |hole| 4 |
-|20      |index Uint16 |sprite char| |mine| 4 |
-|21      |index Uint16 |sprite char| |teleporter|4|
+|19      |index Uint16 | sprite char| | |hole| 4 |
+|20      |index Uint16 |sprite char| | |mine| 4 |
+|21      |index Uint16 |sprite char| | |teleporter|4|
