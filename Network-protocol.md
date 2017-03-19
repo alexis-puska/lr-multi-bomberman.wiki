@@ -78,6 +78,6 @@ Game draw commande
 |16| index : Uint16| sprite : char| | popbonus| | 4 |
 |17|  Uint32(float)| posY : Uint32(float)| sprite : char | | suddentdeath | 10 |
 |18| posX : Uint32(float)|posY : Uint32(float) |type : char |sprite : char| bombe | 11 |
-|19| | | |hole (index : Uint16, sprite : char)| X |
-|20| | | |mine (index : Uint16, sprite : char)| X |
-|21| | | |teleporter (index : Uint16, sprite : char)|3|
+|19| index : Uint16| sprite : char| |hole| 4 |
+|20| index : Uint16| sprite:char| |mine| 4 |
+|21| index : Uint16| sprite:char| |teleporter|4|
