@@ -62,31 +62,23 @@ Game draw commande
 
 | OjbType|data |data  |data  | DESCRIPTION           |
 |:------:|:---:|:----:|:----:|----------------------:|
-|3       |[735 char]|    |      |grid tab|
-|4       |[735 char]|    |      |bonus tab|
-|5       |[16*2 UInt32]|   |      |player|
-|6       |[16 char|||player state|
-|7       |game state|time remaining||game state 0 pause 1 game 2 end|
-||||||
-||||||
-||||||
-||||||||||||
-
-//time/new cycle/playerState/gameState(pause/in game/end)
-//player position
-
-//new empty element
-
-//rail
-//trolley
-//button
-//burnlouis
-//burnbonus
-//burnwall
-//exposion
-//popbonus
-//suddentdeath
-//bombe
-//hole
-//mine
-//teleporter
+|3||||time/new cycle/gameState(pause/in game/end)|
+|4       |[735 char]|    |      |grid tab|
+|5       |[735 char]|    |      |bonus tab|
+|6       |[16*2 UInt32]|   |      |player how draw it|
+|7       |[16 char|||player state|
+|8       |game state|time remaining||game state 0 pause 1 game 2 end|
+|9||||new empty element|
+|10||||rail|
+|11|||| trolley |
+|12|||| button |
+|13|||| burnlouis |
+|14|||| burnbonus |
+|15|||| burnwall |
+|16|||| exposion |
+|17|||| popbonus |
+|18|||| suddentdeath |
+|19|||| bombe |
+|20||||hole|
+|21||||mine|
+|22||||teleporter|
