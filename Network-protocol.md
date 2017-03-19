@@ -67,9 +67,9 @@ Game draw commande
 |5       |[735 char]|    |      |bonus tab| X |
 |6       |[16*2 UInt32]|   |      |player how draw it| X |
 |7       |[16 char]| | |player state| X |
-|8| | | |new empty element (index : Uint16)| X |
-|9| | | |rail (index : Uint16, sprite : char)| X |
-|10| | | | trolley (posX : Uint32(float), posY : Uint32(float), sprite)| X |
+|8| index : Uint16 | | |new empty element| X |
+|9| index : Uint16| sprite : char| |rail | X |
+|10| posX : Uint32(float)| posY : Uint32(float)| sprite : char| trolley| X |
 |11| | | | button (index, sprite)| X |
 |12| | | | burnlouis (posX : Uint32(float), posY : Uint32(float), sprite)| X |
 |13| | | | burnous (index : Uint16, sprite : char)| X |
