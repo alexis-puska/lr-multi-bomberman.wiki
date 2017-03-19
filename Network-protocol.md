@@ -62,23 +62,22 @@ Game draw commande
 
 | OjbType|data |data  |data  | DESCRIPTION           |
 |:------:|:---:|:----:|:----:|----------------------:|
-|3||||time/new cycle/gameState(pause/in game/end)|
+|3| | | |time/new cycle/gameState(pause/in game/end)|
 |4       |[735 char]|    |      |grid tab|
 |5       |[735 char]|    |      |bonus tab|
 |6       |[16*2 UInt32]|   |      |player how draw it|
 |7       |[16 char]| | |player state|
-|8| | | |game state time remaining game state 0 pause 1 game 2 end|
-|9| | | |new empty element|
-|10| | | |rail|
-|11| | | | trolley |
-|12| | | | button |
-|13| | | | burnlouis |
-|14| | | | burnbonus |
-|15| | | | burnwall |
-|16| | | | exposion |
-|17| | | | popbonus |
-|18| | | | suddentdeath |
-|19| | | | bombe |
-|20| | | |hole|
-|21| | | |mine|
-|22| | | |teleporter|
+|8| | | |new empty element|
+|9| | | |rail|
+|10| | | | trolley |
+|11| | | | button |
+|12| | | | burnlouis |
+|13| | | | burnbonus |
+|14| | | | burnwall |
+|15| | | | exposion |
+|16| | | | popbonus |
+|17| | | | suddentdeath |
+|18| | | | bombe |
+|19| | | |hole|
+|20| | | |mine|
+|21| | | |teleporter|
