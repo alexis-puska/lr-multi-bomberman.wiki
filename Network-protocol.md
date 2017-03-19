@@ -60,24 +60,24 @@ command to draw game config screen
 
 Game draw commande
 
-| OjbType|data |data  |data  | DESCRIPTION           |
-|:------:|:---:|:----:|:----:|----------------------:|
-|3| | | |time/new cycle/gameState(pause/in game/end)|
-|4       |[735 char]|    |      |grid tab|
-|5       |[735 char]|    |      |bonus tab|
-|6       |[16*2 UInt32]|   |      |player how draw it|
-|7       |[16 char]| | |player state|
-|8| | | |new empty element|
-|9| | | |rail|
-|10| | | | trolley |
-|11| | | | button |
-|12| | | | burnlouis |
-|13| | | | burnbonus |
-|14| | | | burnwall |
-|15| | | | exposion |
-|16| | | | popbonus |
-|17| | | | suddentdeath |
-|18| | | | bombe |
-|19| | | |hole|
-|20| | | |mine|
-|21| | | |teleporter|
+| OjbType|data |data  |data  | DESCRIPTION           | length |
+|:------:|:---:|:----:|:----:|----------------------:|:-:|
+|3| | | |time/new cycle/gameState(pause/in game/end)| X |
+|4       |[735 char]|    |      |grid tab| X |
+|5       |[735 char]|    |      |bonus tab| X |
+|6       |[16*2 UInt32]|   |      |player how draw it| X |
+|7       |[16 char]| | |player state| X |
+|8| | | |new empty element (index : Uint16)| X |
+|9| | | |rail (index : Uint16, sprite : char)| X |
+|10| | | | trolley (posX : Uint32(float), posY : Uint32(float), sprite)| X |
+|11| | | | button (index, sprite)| X |
+|12| | | | burnlouis (posX : Uint32(float), posY : Uint32(float), sprite)| X |
+|13| | | | burnous (index : Uint16, sprite : char)| X |
+|14| | | | burnwall (index : Uint16, sprite : char)| X |
+|15| | | | explosion (index : Uint16, type : char, sprite : char)| X |
+|16| | | | popbonus (inde : Uint16x, sprite : char)| X |
+|17| | | | suddentdeath (posX, posY, sprite : char)| X |
+|18| | | | bombe (posX : Uint32(float), posY : Uint32(float), type : char, sprite : char)| X |
+|19| | | |hole (index : Uint16, sprite : char)| X |
+|20| | | |mine (index : Uint16, sprite : char)| X |
+|21| | | |teleporter (index : Uint16, sprite : char)|3|
