@@ -82,8 +82,8 @@ Game draw commande
 |20      |index Uint16 |sprite char| | |mine| 4 |
 |21      |index Uint16 |sprite char| | |teleporter|4|
 |22      |posX Uint16(float)|posY Uint16(float) | | | ghost|5|
-|23      |0 / 1 char | | | | start musique menu / battle|2|
-|24      |X char |0 / 1 char | | | play Sound X - Stop / start|2|
+|23      |musique char | start/stop char | | | musique|3|
+|24      |sound char |channel char | start/stop char| | play Sound X - Stop / start|4|
 
 
 0 - bip
