@@ -83,7 +83,7 @@ Game draw commande
 |21      |index Uint16 |sprite char| | |teleporter|4|
 |22      |posX Uint16(float)|posY Uint16(float) | | | ghost|5|
 |23      |musique char | start/stop char | | | musique|3|
-|24      |sound char |channel char | start/stop char| | play Sound X - Stop / start|4|
+|24      |sound char |channel char | start stop char| | play Sound X - Stop / start|4|
 
 
 0 - bip
