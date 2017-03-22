@@ -81,3 +81,23 @@ Game draw commande
 |19      |index Uint16 | sprite char| | |hole| 4 |
 |20      |index Uint16 |sprite char| | |mine| 4 |
 |21      |index Uint16 |sprite char| | |teleporter|4|
+|22      |posX Uint16(float)|posY Uint16(float) | | | ghost|5|
+|23      |0 / 1 char | | | | start musique menu / battle|2|
+|24      |X char |0 / 1 char | | | play Sound X - Stop / start|2|
+
+
+0 - bip
+1 - bounce
+2 - sound_burn
+3 - sound_cancel
+4 - sound_end
+5 - sound_fire
+6 - sound_hole1
+7 - sound_hole2
+8 - sound_hole3
+9 - sound_kick
+10 - sound_louis
+11 - sound_mine
+12 - sound_teleporter_close
+13 - sound_teleporter_open
+14 - sound_valide
