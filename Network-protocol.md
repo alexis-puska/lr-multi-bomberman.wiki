@@ -86,18 +86,19 @@ Game draw commande
 |24      |sound char |channel char | start stop char| | play Sound X - Stop / start|4|
 
 
-- 0 bip
-- 1 bounce
-- 2 sound_burn
-- 3 sound_cancel
-- 4 sound_end
-- 5 sound_fire
-- 6 sound_hole1
-- 7 sound_hole2
-- 8 sound_hole3
-- 9 sound_kick
-- 10 sound_louis
-- 11 sound_mine
-- 12 sound_teleporter_close
-- 13 sound_teleporter_open
-- 14 sound_valide
+0 - bip
+1 - bounce
+2 - sound_burn
+3 - sound_cancel
+4 - sound_end
+5 - sound_fire
+6 - sound_hole1
+7 - sound_hole2
+8 - sound_hole3
+9 - sound_kick
+10 - sound_louis
+11 - sound_mine
+12 - sound_teleporter_close
+13 - sound_teleporter_open
+14 - sound_valide
+
