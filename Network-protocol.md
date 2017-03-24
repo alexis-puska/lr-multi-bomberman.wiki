@@ -62,7 +62,7 @@ Game draw commande
 
 | OjbType|data         |data  |data  |data  | DESCRIPTION           | length |
 |:------:|:-----------:|:----:|:----:|:----:|----------------------:|:-:|
-|3       |time char| char new cycle| char game state| | | 4 |
+|3       |tick remain Uint16| char new cycle| char game state| | | 5 |
 |4       |[735 char]   |    |      | |grid tab| 736 |
 |5       |[735 char]   |    |      | |bonus tab| 736 |
 |6       |posX Uint16(float)| posY Uint16(float)|UInt16 sprite|Sint16 louis char spaceship|player how draw it| 10 |
