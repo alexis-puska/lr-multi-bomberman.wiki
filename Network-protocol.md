@@ -84,6 +84,8 @@ Game draw commande
 |22      |posX Uint16(float)|posY Uint16(float) | | | ghost|5|
 |23      |musique char | start/stop char | | | musique|3|
 |24      |sound char |channel char | start stop char| | play Sound X - Stop / start|4|
+|25      |index Uint16 | | | | a bonus appear|3|
+|26      |index Uint16 | | | | a bonus is take / burn|3|
 
 
 - 0 - bip
