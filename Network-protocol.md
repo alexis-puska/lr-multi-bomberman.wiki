@@ -65,7 +65,7 @@ Game draw commande
 |3       |tick remain Uint16| char new cycle| char game state| | | 5 |
 |4       |[735 char]   |    |      | |grid tab| 736 |
 |5       |[735 char]   |    |      | |bonus tab| 736 |
-|6       |posX Uint16(float)| posY Uint16(float)|UInt16 sprite|Sint16 louis char spaceship|player how draw it| 10 |
+|6       |posX Uint16(float)| posY Uint16(float)|UInt16 sprite|Sint16 louis char spaceship bool inverse|player how draw it| 11 |
 |7       |[16 char]    | | | |player state| 17 |
 |8       |index Uint16 | | | |new empty element| 3 |
 |9       |index Uint16 | sprite char| | |rail | 4 |
@@ -74,9 +74,9 @@ Game draw commande
 |12      |posX Uint16(float)| posY Uint16(float)| sprite char| | burnlouis | 6 |
 |13      |index Uint16 | sprite char| | | burnbonus| 4 |
 |14      |index Uint16 | sprite char| | | burnwall| 4 |
-|15      |index Uint16 | type char| sprite : char| | explosion| 5 |
+|15      |index Uint16 | | | | explosion| 3 |
 |16      |index Uint16 | sprite char| | | popbonus| 4 |
-|17      |Uint16 float | posY Uint16(float)| sprite : char | | suddentdeath | 6 |
+|17      |index Uint16 | |  | | suddentdeath | 3 |
 |18      |posX Uint16(float)|posY Uint16(float) |type : char |sprite : char| bombe | 7 |
 |19      |index Uint16 | sprite char| | |hole| 4 |
 |20      |index Uint16 |sprite char| | |mine| 4 |
@@ -84,7 +84,7 @@ Game draw commande
 |22      |posX Uint16(float)|posY Uint16(float) | | | ghost|5|
 |23      |musique char | start/stop char | | | musique|3|
 |24      |sound char |channel char | start stop char| | play Sound X - Stop / start|4|
-|25      |index Uint16 | | | | a bonus appear|3|
+|25      |index Uint16 | char type | | | a bonus appear|4|
 |26      |index Uint16 | | | | a bonus is take / burn|3|
 
 
